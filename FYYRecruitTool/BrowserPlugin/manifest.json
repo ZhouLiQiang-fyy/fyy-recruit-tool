@@ -1,0 +1,22 @@
+{
+    "manifest_version": 3,
+    "name": "FYY ZhaoPin",
+    "version": "0.0.1",
+    "description": "提取招聘网页的简历",
+    "action": {
+        "default_icon": "icons/icon.png",
+        "default_title": "招聘简历提取",
+        "default_popup": "popup/index.html"
+    },
+    "content_scripts": [
+        {
+            "matches": ["https://rd6.zhaopin.com/*"],
+            "css": ["content/index.css"],
+            "js": ["content/jquery.js", "content/index.js"]
+        }
+    ],
+    "permissions": [
+        "notifications",
+        "tabs"
+    ]
+}

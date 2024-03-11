@@ -4,7 +4,9 @@
 使用浏览器扩展程序提取招聘简历的工具，目前支持谷歌浏览器、智联招聘。
 
 #### 软件架构
-软件架构说明
+NetCoreApi--后端，使用.NET Core开发API
+BrowserPlugin--浏览器插件
+Vue3--前端，使用Vue3开发，主要是图表
 
 
 #### 安装教程
@@ -29,9 +31,7 @@
 
 #### 特技
 
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+1.  .NET Core
+2.  SqlSugar
+3.  谷歌扩展程序（插件）
+4.  Vue3

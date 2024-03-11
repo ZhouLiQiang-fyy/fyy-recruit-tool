@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
+    <DocumentationFile></DocumentationFile>
+  </PropertyGroup>
+	<ItemGroup>
+		<FrameworkReference Include="Microsoft.AspNetCore.App" />
+	</ItemGroup>
+	<ItemGroup>
+	  <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.0" />
+	  <PackageReference Include="Microsoft.OpenApi" Version="1.6.11" />
+	  <PackageReference Include="NLog" Version="5.2.7" />
+	  <PackageReference Include="NLog.Extensions.Logging" Version="5.3.7" />
+	  <PackageReference Include="NLog.Web.AspNetCore" Version="5.3.7" />
+	  <PackageReference Include="SqlSugar.IOC" Version="2.0.0" />
+	  <PackageReference Include="SqlSugarCore" Version="5.1.4.127" />
+	  <PackageReference Include="Swashbuckle.AspNetCore.Filters" Version="7.0.12" />
+	  <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="6.5.0" />
+	</ItemGroup>
+	<ItemGroup>
+	  <ProjectReference Include="..\FYY.Common\FYY.Common.csproj" />
+	</ItemGroup>
+
+</Project>

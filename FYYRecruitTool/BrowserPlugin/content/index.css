@@ -1,0 +1,27 @@
+#fyy_move_page{
+    width: 200px; 
+    user-select: none; 
+    background: white; 
+    border: 1px solid; 
+    height: 200px; 
+    position: fixed; 
+    right: 0; 
+    bottom: 0; 
+    z-index: 1000001;
+}
+
+#fyy_move_h3{
+    text-align: center; 
+    line-height: 40px; 
+    cursor: move;
+}
+
+#fyy_butCheck{
+    margin-left: 10px;
+    background-color: yellowgreen;
+}
+
+#fyy_butExtract{
+    margin-left: 40px;
+    background-color: yellow;
+}
